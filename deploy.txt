@@ -1,0 +1,17 @@
+ Docker Deployment
+
+
+You can run the application as a Docker container.
+
+Build:
+
+docker build -t email-automation .
+
+
+Run (Daemon Mode with Secrets):
+
+docker run -d --name marine-email-bot \
+  --restart unless-stopped \
+  -v "$(pwd):/app/data" \
+  -e SMTP_PASSWORD="JAil#$1993" \
+  email-automation

@@ -1,0 +1,19 @@
+# Build Artifacts
+target/
+*.class
+
+# IDE Config
+.idea/
+*.iml
+.vscode/
+
+# Logs and State
+*.log
+last_run.txt
+
+# Sensitive Configuration
+src/main/resources/application.properties
+
+# OS Files
+.DS_Store
+Thumbs.db

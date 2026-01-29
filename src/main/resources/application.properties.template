@@ -1,0 +1,15 @@
+# SMTP Configuration
+smtp.host=smtp.office365.com
+smtp.port=587
+smtp.username=your-email@domain.com
+smtp.password=your-password
+smtp.auth=true
+smtp.starttls=true
+
+# Application Paths (Relative to running directory)
+app.contacts.file=Copy of Marine Open  STOP Active Policy.xls
+app.template.file=src/main/resources/templates/email_template.html
+
+# Scheduler
+schedule.hour=10
+schedule.minute=00
